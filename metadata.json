@@ -1,0 +1,6 @@
+{
+  "name": "Gor's Billiard: Pretérito Perfecto",
+  "description": "Իսպաներենի անցյալ ժամանակի (Pretérito Perfecto) վարժություններ Գոռի համար: Խաղա բիլիարդ և սովորիր անկանոն բայերը:",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
